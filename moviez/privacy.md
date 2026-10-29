@@ -4,7 +4,7 @@ title: Privacy Policy
 ---
 ## Find movies to watch
 
-## Privacy policy & Terms
+## Privacy Policy
 
 This policy applies to all information collected by **Find movies to watch** (**Find movies**) app.
 
@@ -38,9 +38,9 @@ If **Find movies**, or substantially all of its assets, were acquired, or in the
 
 Although most changes are likely to be minor, **Find movies** may change its Privacy Policy from time to time, and at **Find movies**’s sole discretion. Your continued use of this app after any change in this Privacy Policy will constitute your acceptance of such change.
 
-#### Indemnity
+#### Terms of Service
 
-You hereby indemnify us and undertake to keep us indemnified against any losses, damages, costs, liabilities, and expenses (including, without limitation, legal expenses and any amounts paid by us to a third party in settlement of a claim or dispute on the advice of our legal advisers) incurred or suffered by us arising out of the use of this app or any breach by you of any provision of these terms of use, or arising out of any claim that you have breached any provision of these terms of use.
+Use of **Find movies** is also governed by our [Terms of Service][10].
 ___
 
 #### **Contacting Us**
@@ -49,6 +49,7 @@ If you have questions regarding this privacy policy, please e-mail [contact@cood
 #### **Changes to this policy**
 If we decide to change our privacy policy, we will post those changes on this page. Summary of changes so far:
 
+* **October 29, 2026**: Moved terms of use to a separate [Terms of Service][10] page
 * **July 14, 2026**: Add AdMob
 * **April 14, 2025**: Remove AdMob
 * **November 26, 2020**: Add legal boilerplate
@@ -64,3 +65,4 @@ If we decide to change our privacy policy, we will post those changes on this pa
 [7]: https://policies.google.com/privacy
 [8]: https://firebase.google.com
 [9]: https://github.com/coodly/CloudInsight
+[10]: /moviez/terms

@@ -38,4 +38,4 @@ Your watchlist lives in your own private iCloud container. Find Movies does not 
 
 *This product uses the TMDb API but is not endorsed or certified by TMDb.*
 
-[Privacy Policy](/moviez/privacy)
+[Privacy Policy](/moviez/privacy) · [Terms of Service](/moviez/terms)
