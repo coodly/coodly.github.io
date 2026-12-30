@@ -11,6 +11,7 @@ This policy applies to all information collected by **Find movies to watch** (**
 #### **Summary**
 * **Find movies** has no user accounts and does not ask for your name, e-mail address or other contact details.
 * Search terms are sent to The Movie DB to find movies.
+* To show where movies can be streamed, the app checks them for your country in a shared list kept in Apple iCloud.
 * Ads are shown using Google AdMob, which collects device and usage data.
 * Subscriptions are paid through Apple or Google Play and managed using RevenueCat.
 * On iOS, your watchlist is kept in your private iCloud.
@@ -29,6 +30,11 @@ This product uses the TMDb API but is not endorsed or certified by TMDb.
 
 For **The Movie DB** privacy policy click [here][2]. For **Cloudflare** privacy policy click [here][12].
 
+#### **Streaming availability**
+To show where you can stream a movie, the app checks the movies you browse or open against a shared list kept in Apple's [iCloud][16]. Because availability differs by country, your country is included, based on your App Store or Google Play account or your device settings. Movies missing from the list are added to it. The list holds only movie information and contains nothing about you. On Android, these requests go through our server.
+
+For **Apple** privacy policy click [here][17].
+
 #### **AdMob**
 **Find movies** shows ads using Google [AdMob][6] SDK. AdMob automatically collects data and shares it with Google for advertising, analytics and fraud prevention:
 
@@ -45,7 +51,7 @@ Where required, you are asked for consent before ads are requested. Depending on
 You can find Google privacy policy [here][7], and more about how Google uses data from apps that use its services [here][13].
 
 #### **Watchlist (iOS)**
-Your watchlist details are kept in private iCloud container that only you have access to.
+Your watchlist details are kept in a private iCloud container that only you have access to.
 
 #### **Subscriptions**
 You can subscribe to remove ads. Payments are processed by Apple on iOS and by Google Play on Android, and we never receive your payment details. Subscription status is managed using [RevenueCat][14], which receives your purchase history for this app, a randomly generated app user ID and basic device information. For **RevenueCat** privacy policy click [here][15].
@@ -53,12 +59,12 @@ You can subscribe to remove ads. Payments are processed by Apple on iOS and by G
 You can manage or cancel your subscription in your Apple account settings on iOS, or in the Google Play Store app under Payments & subscriptions on Android.
 
 #### **Data Security**
-Data sent by the app to our server, The Movie DB, AdMob and RevenueCat is encrypted in transit.
+Data sent by the app to our server, The Movie DB, iCloud, AdMob and RevenueCat is encrypted in transit.
 
 #### **Data Retention and Deletion**
-We do not keep a database of users. Movie information cached by the app stays on your device and is removed when you delete the app. On iOS, you can remove movies from your watchlist in the app, and delete app data stored in iCloud using your device's iCloud settings.
+We do not keep a database of users. Movie information cached by the app stays on your device and is removed when you delete the app. On iOS, you can remove movies from your watchlist in the app, and delete app data stored in your private iCloud using your device's iCloud settings. The shared streaming availability list contains no personal information.
 
-Data collected by Google, The Movie DB, Cloudflare and RevenueCat is kept according to their privacy policies. If you have questions about your data or want to request deletion, please e-mail [contact@coodly.com][1].
+Data collected by Apple, Google, The Movie DB, Cloudflare and RevenueCat is kept according to their privacy policies. If you have questions about your data or want to request deletion, please e-mail [contact@coodly.com][1].
 
 #### **Your Consent**
 By using **Find movies**, you consent to our privacy policy.
@@ -87,6 +93,7 @@ If you have questions regarding this privacy policy, please e-mail [contact@cood
 #### **Changes to this policy**
 If we decide to change our privacy policy, we will post those changes on this page. Summary of changes so far:
 
+* **December 30, 2026**: Add streaming availability
 * **December 29, 2026**: Add subscriptions on Android and Google Play Integrity checks
 * **December 28, 2026**: Cover both iOS and Android. Add details about AdMob, search, subscriptions and data retention. Remove in app feedback
 * **October 29, 2026**: Moved terms of use to a separate [Terms of Service][10] page
@@ -107,3 +114,5 @@ If we decide to change our privacy policy, we will post those changes on this pa
 [13]: https://policies.google.com/technologies/partner-sites
 [14]: https://www.revenuecat.com
 [15]: https://www.revenuecat.com/privacy
+[16]: https://www.icloud.com
+[17]: https://www.apple.com/legal/privacy/
